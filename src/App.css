@@ -1,0 +1,75 @@
+/* src/App.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #a0eaf0, #d7f3e3);
+}
+
+.App {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 700px;
+  margin: auto;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  color: #2b2b2b;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 8px;
+  padding: 12px 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  transition: all 0.2s ease-in-out;
+  color: #fff;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button.mood {
+  background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+button.quote-btn {
+  background: linear-gradient(135deg, #84fab0, #8fd3f4);
+}
+
+.mood-history {
+  margin-top: 25px;
+  text-align: left;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.mood-history ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mood-history li {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+.quote {
+  margin-top: 30px;
+  font-style: italic;
+  color: #333;
+  font-size: 1.1rem;
+}
