@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mood-tracker/static/css/main.1f6e86b9.css",
+    "main.js": "/mood-tracker/static/js/main.95a68c0d.js",
+    "index.html": "/mood-tracker/index.html",
+    "main.1f6e86b9.css.map": "/mood-tracker/static/css/main.1f6e86b9.css.map",
+    "main.95a68c0d.js.map": "/mood-tracker/static/js/main.95a68c0d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f6e86b9.css",
+    "static/js/main.95a68c0d.js"
+  ]
+}
